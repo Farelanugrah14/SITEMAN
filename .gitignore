@@ -1,0 +1,21 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and generated output
+**/node_modules/
+**/vendor/
+**/dist/
+**/coverage/
+tmp/
+
+# Local databases, logs, and editor state
+backend/database/*.sqlite*
+*.sql
+*.log
+.DS_Store
+Thumbs.db
